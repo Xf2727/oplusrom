@@ -1,10 +1,10 @@
-本地更新时间: 2026-11-18 05:27:14
+本地更新时间: 2026-12-15 09:17:43
 查询地区: CN
-最新 OTA 版本: OPD2413_11.F.33_2330_202611050127
-版本名称: OPD2413_17.0.0.103(CN01)
+最新 OTA 版本: OPD2413_11.F.38_2380_202612062325
+版本名称: OPD2413_17.0.1.200(CN01)
 Android 版本: Android 17
-ColorOS 版本: OPD2413_17.0.0.103(CN01)
-安全补丁: 2026-10-01
-发布时间: 2026/11/18 02:59:26
-ROM 下载链接: https://component-ota-cn.allawntech.com/downloadCheck?c=1e23ba3433d5cab179324d9310310049&p=a6c78fdd3654888a3cce8ea84a97386c9076aee51e6054a583be5bbf93790592b8eb34d2ee7f6171ee3dd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=ee58b5d8814504ca904117e732abfd6c&id=6aebce3b350d39017fff33bf&taste=1&supportDLTaste=0&mode=1&tr=manual&s=73d84fd1eef6fba329b7cba9739f7e52
-更新日志链接: https://gauss-compotacostauto-cn.allawnfs.com/remove-1e23ba3433d5cab179324d9310310049/component-ota/26/11/18/59baa83c171d481792ea38e15fee3f0c.html
+ColorOS 版本: OPD2413_17.0.1.200(CN01)
+安全补丁: 2026-11-01
+发布时间: 2026/12/15 09:16:15
+ROM 下载链接: https://component-ota-cn.allawntech.com/downloadCheck?c=8eeb70dd64e0ffa91752fe31a8cfe6ea&p=a6c78fdd3657888a3ece8eab4b993463c223aee3196654a185b95ab994205390b9b762d8b1706127ba68d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=452f484ebe4169e7669e605cf1e49db9&id=6b20f36c350d39017fff73e3&taste=1&supportDLTaste=0&mode=1&tr=manual&s=930a4e1949a6eca8074d2b1f3ed228dc
+更新日志链接: https://gauss-compotacostauto-cn.allawnfs.com/remove-8eeb70dd64e0ffa91752fe31a8cfe6ea/component-ota/26/12/15/60bb8d3f7fa14df2a210b2e29e63f04b.html

@@ -1,10 +1,10 @@
-本地更新时间: 2026-11-20 05:10:19
+本地更新时间: 2026-12-15 09:17:29
 查询地区: CN
-最新 OTA 版本: PLQ110_11.C.15_1150_202611052132
-版本名称: PLQ110_17.0.1.200(CN01)
+最新 OTA 版本: PLQ110_11.C.16_1160_202612051454
+版本名称: PLQ110_17.0.2.300(CN01)
 Android 版本: Android 17
-ColorOS 版本: PLQ110_17.0.1.200(CN01)
-安全补丁: 2026-11-01
-发布时间: 2026/11/20 03:30:06
-ROM 下载链接: https://component-ota-cn.allawntech.com/downloadCheck?c=d8a54526b84094f2a2f2011d1abebdc5&p=a6c78fdd3654888839cedca9109b37679579feb34a3254f58cbb03eac77e509bedbc368db67c6372eb6ad3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=3b2e10ff5e376635c813f578cd5a3377&id=6afdc5127d8131017f15aa0e&taste=1&supportDLTaste=0&mode=1&tr=manual&s=92d28235a7d02fc93f5c30545b17791e
-更新日志链接: https://gauss-componentotacostmanual-cn.allawnfs.com/remove-d8a54526b84094f2a2f2011d1abebdc5/component-ota/26/11/20/ad85d0765d5c44b4be49b667dad38e39.html
+ColorOS 版本: PLQ110_17.0.2.300(CN01)
+安全补丁: 2026-12-01
+发布时间: 2026/12/15 09:14:11
+ROM 下载链接: https://component-ota-cn.allawntech.com/downloadCheck?c=91887a4d76d690235780ed279692bbe8&p=a6c78fdd3657888a3cce89a9139c36619e74a8e81e6454f587bb00b8972f0491b8ea6289e67e6623ba39d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=fd5fb0470d68ef74d06106d4f51dfb79&id=6b142392350d39017fff66d8&taste=1&supportDLTaste=0&mode=1&tr=manual&s=a167759aecd65fd3fb2f2177940a3d61
+更新日志链接: https://gauss-compotacostauto-cn.allawnfs.com/remove-91887a4d76d690235780ed279692bbe8/component-ota/26/12/15/48d7e205254b4e2ab04f8d9e5a5b908d.html
