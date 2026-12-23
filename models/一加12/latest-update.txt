@@ -1,10 +1,10 @@
-本地更新时间: 2026-11-10 05:30:49
+本地更新时间: 2026-12-23 18:30:48
 查询地区: CN
-最新 OTA 版本: PJD110_11.H.11_3110_202610291230
-版本名称: PJD110_17.0.0.100(CN01)
+最新 OTA 版本: PJD110_11.H.15_3150_202612130024
+版本名称: PJD110_17.0.2.300(CN01)
 Android 版本: Android 17
-ColorOS 版本: PJD110_17.0.0.100(CN01)
-安全补丁: 2026-11-01
-发布时间: 2026/11/10 03:33:12
-ROM 下载链接: https://component-ota-cn.allawntech.com/downloadCheck?c=85d6e4cafaaf9a679655f93fb645bda6&p=a6c78fdd3655888830ce8bab4b9764679476f4e8196554f68cb65bbb967e5697e2ed6bdde0293023b86ed3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=51b5a06ef9387efaa55a070796bb4092&id=6ae336e4350d39017fff28e6&taste=1&supportDLTaste=0&mode=1&tr=manual&s=9ab31da9b32314936ec97465de2a5937
-更新日志链接: https://gauss-compotacostauto-cn.allawnfs.com/remove-85d6e4cafaaf9a679655f93fb645bda6/component-ota/26/11/10/7fd0def4dfff4e0e82fd4c438e81ff8f.html
+ColorOS 版本: PJD110_17.0.2.300(CN01)
+安全补丁: 2026-12-01
+发布时间: 2026/12/23 08:02:06
+ROM 下载链接: https://component-ota-cn.allawntech.com/downloadCheck?c=6d6f72e5b99e9e99a1bf70ee4299c6db&p=a6c78fdd3657888b3ace8eae409f34609571f9e01c3554f6d7bd5bbbc0795595eaea6a8eef2d3321be32d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=4465476f8323f417fc4689676b2613b6&id=6b2b7b8a350d39017fff7d70&taste=1&supportDLTaste=0&mode=1&tr=manual&s=a26b47dbc498c130a2d20f00e82f6728
+更新日志链接: https://gauss-compotacostauto-cn.allawnfs.com/remove-6d6f72e5b99e9e99a1bf70ee4299c6db/component-ota/26/12/23/a131240fb4db45bc92dceaf2f50d057d.html
